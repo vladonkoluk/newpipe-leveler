@@ -55,6 +55,9 @@
     <string name="leveler_ratio_4">4:1 — normal</string>
     <string name="leveler_ratio_8">8:1 — strong</string>
     <string name="leveler_ratio_20">20:1 — nothing ever blasts</string>
+    <string name="leveler_toggle_label">Level</string>
+    <string name="leveler_toggle_on">Sound processing on: leveling and noise suppression</string>
+    <string name="leveler_toggle_off">Sound processing off: original sound</string>
     <!-- Slow internet -->
     <string name="smooth_category_title">Slow internet</string>
     <string name="smooth_big_buffer_title">Large video buffer</string>

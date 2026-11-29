@@ -55,6 +55,9 @@
     <string name="leveler_ratio_4">4:1 — обычно</string>
     <string name="leveler_ratio_8">8:1 — сильно</string>
     <string name="leveler_ratio_20">20:1 — ничего не бахнет</string>
+    <string name="leveler_toggle_label">Ровно</string>
+    <string name="leveler_toggle_on">Обработка звука включена: выравнивание и шумоподавление</string>
+    <string name="leveler_toggle_off">Обработка звука выключена: звук как в оригинале</string>
     <!-- Плохой интернет -->
     <string name="smooth_category_title">Медленный интернет</string>
     <string name="smooth_big_buffer_title">Большой запас видео</string>

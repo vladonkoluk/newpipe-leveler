@@ -218,6 +218,7 @@ class PlayerLayoutController(private val player: Player) {
         binding.bottomControls.setPaddingRelative(controlsPad, 0, controlsPad, 0)
         binding.qualityTextView.setPadding(buttonsPad, buttonsPad, buttonsPad, buttonsPad)
         binding.playbackSpeed.setPadding(buttonsPad, buttonsPad, buttonsPad, buttonsPad)
+        binding.levelerToggle.setPadding(buttonsPad, buttonsPad, buttonsPad, buttonsPad)
         binding.playbackSpeed.minimumWidth = buttonsMinWidth
         binding.captionTextView.setPadding(buttonsPad, buttonsPad, buttonsPad, buttonsPad)
     }
@@ -320,6 +321,8 @@ class PlayerLayoutController(private val player: Player) {
 
         player.menuController.buildPlaybackSpeedMenu()
         binding.playbackSpeed.visibility = View.VISIBLE
+        // настройку могли поменять на экране настроек
+        PlayerLevelerToggle.render(player)
     }
 
     //////////////////////////////////////////////////////////////////////////

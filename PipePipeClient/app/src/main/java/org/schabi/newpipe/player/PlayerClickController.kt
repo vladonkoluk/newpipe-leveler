@@ -45,6 +45,7 @@ class PlayerClickController(private val player: Player) :
         binding.playbackSpeed.setOnClickListener { v ->
             player.menuController.onPlaybackSpeedClicked(v)
         }
+        PlayerLevelerToggle.setup(player)
 
         binding.playbackSeekBar.setOnSeekBarChangeListener(player.progressController)
         binding.captionTextView.setOnClickListener(this)

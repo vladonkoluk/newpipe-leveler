@@ -230,6 +230,20 @@
 
                     </LinearLayout>
 
+                    <!-- PipePipe Leveler: вкл/выкл всей обработки звука одной кнопкой -->
+                    <org.schabi.newpipe.views.NewPipeTextView
+                        android:id="@+id/levelerToggle"
+                        android:layout_width="wrap_content"
+                        android:layout_height="35dp"
+                        android:layout_marginEnd="8dp"
+                        android:background="?attr/selectableItemBackground"
+                        android:gravity="center"
+                        android:minWidth="0dp"
+                        android:padding="@dimen/player_main_buttons_padding"
+                        android:text="@string/leveler_toggle_label"
+                        android:textColor="@android:color/white"
+                        android:textStyle="bold" />
+
                     <org.schabi.newpipe.views.NewPipeTextView
                         android:id="@+id/qualityTextView"
                         android:layout_width="wrap_content"
