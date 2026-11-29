@@ -263,6 +263,12 @@ public class VideoPlaybackResolver implements PlaybackResolver {
         selectedCodec = selectedStream.getCodec();
     }
 
+    /** PipePipe Leveler: следующие видео — снова в качестве из настроек. */
+    public void clearSelectedStream() {
+        selectedResolution = null;
+        selectedCodec = null;
+    }
+
     public void addBlacklistUrl(@NonNull final String url) {
         blacklistUrls.add(url);
     }

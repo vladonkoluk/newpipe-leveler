@@ -158,6 +158,29 @@
 
     <PreferenceCategory
         android:layout="@layout/settings_category_header_layout"
+        android:title="@string/smooth_category_title"
+        app:singleLineTitle="false"
+        app:iconSpaceReserved="false">
+
+        <SwitchPreferenceCompat
+            android:defaultValue="true"
+            android:key="@string/smooth_big_buffer_key"
+            android:summary="@string/smooth_big_buffer_summary"
+            android:title="@string/smooth_big_buffer_title"
+            app:singleLineTitle="false"
+            app:iconSpaceReserved="false" />
+
+        <SwitchPreferenceCompat
+            android:defaultValue="true"
+            android:key="@string/smooth_downshift_key"
+            android:summary="@string/smooth_downshift_summary"
+            android:title="@string/smooth_downshift_title"
+            app:singleLineTitle="false"
+            app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:layout="@layout/settings_category_header_layout"
         android:title="@string/leveler_category_title"
         app:singleLineTitle="false"
         app:iconSpaceReserved="false">

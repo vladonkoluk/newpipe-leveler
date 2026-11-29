@@ -89,4 +89,5 @@ jobs:
         working-directory: PipePipeClient
         run: >
           ./gradlew :app:testDebugUnitTest --tests 'org.schabi.newpipe.player.leveler.*'
+          --tests 'org.schabi.newpipe.player.smooth.*'
           -DskipFormatKtlint --stacktrace

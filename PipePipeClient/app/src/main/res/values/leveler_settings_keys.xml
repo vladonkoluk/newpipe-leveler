@@ -2,6 +2,9 @@
 <!-- Выравнивание громкости (NewPipe Leveler): ключи и значения настроек -->
 <resources translatable="false">
     <string name="leveler_status_key">leveler_status_key</string>
+    <!-- PipePipe Leveler: плохой интернет -->
+    <string name="smooth_big_buffer_key">smooth_big_buffer_key</string>
+    <string name="smooth_downshift_key">smooth_downshift_key</string>
     <string name="leveler_enabled_key">leveler_enabled_key</string>
     <string name="leveler_clarity_key">leveler_clarity_key</string>
     <string name="leveler_noise_key">leveler_noise_key</string>

@@ -55,4 +55,11 @@
     <string name="leveler_ratio_4">4:1 — обычно</string>
     <string name="leveler_ratio_8">8:1 — сильно</string>
     <string name="leveler_ratio_20">20:1 — ничего не бахнет</string>
+    <!-- Плохой интернет -->
+    <string name="smooth_category_title">Медленный интернет</string>
+    <string name="smooth_big_buffer_title">Большой запас видео</string>
+    <string name="smooth_big_buffer_summary">Загружать до 4 минут вперёд (обычно 50 секунд): на медленном или прерывистом интернете видео реже зависает. После остановки продолжает, набрав 8 секунд запаса. Если часто пропускать куски, трафика уходит больше. Применяется со следующего запуска плеера</string>
+    <string name="smooth_downshift_title">Снижать качество при зависаниях</string>
+    <string name="smooth_downshift_summary">Если видео зависает (одна остановка дольше 5 секунд или две за минуту), качество снижается на ступень, например 1080p → 720p, с того же места. Следующее видео — снова в качестве из настроек. Поставьте «Разрешение по умолчанию: Лучшее разрешение», чтобы начинать с максимума</string>
+    <string name="smooth_downshift_toast">Интернет не успевает — качество снижено до %1$s</string>
 </resources>

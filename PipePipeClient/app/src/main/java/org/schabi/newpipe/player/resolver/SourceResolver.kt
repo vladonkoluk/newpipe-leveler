@@ -71,6 +71,10 @@ class SourceResolver(
         videoResolver.setSelectedStream(stream)
     }
 
+    fun clearSelectedStream() {
+        videoResolver.clearSelectedStream()
+    }
+
     fun getAudioTrack(): String? = videoResolver.audioTrack
 
     fun setAudioTrack(audioTrackId: String?) {

@@ -55,4 +55,11 @@
     <string name="leveler_ratio_4">4:1 — normal</string>
     <string name="leveler_ratio_8">8:1 — strong</string>
     <string name="leveler_ratio_20">20:1 — nothing ever blasts</string>
+    <!-- Slow internet -->
+    <string name="smooth_category_title">Slow internet</string>
+    <string name="smooth_big_buffer_title">Large video buffer</string>
+    <string name="smooth_big_buffer_summary">Load up to 4 minutes ahead (normally 50 seconds): video stalls less on slow or unstable internet. After a stall, resumes once 8 seconds are buffered. Uses more data if you skip a lot. Applies from the next player start</string>
+    <string name="smooth_downshift_title">Lower quality on stalls</string>
+    <string name="smooth_downshift_summary">If video stalls (one stop longer than 5 seconds or two within a minute), quality drops one step, e.g. 1080p → 720p, from the same position. The next video starts at the quality from settings again. Set «Default resolution: Best» to start at maximum</string>
+    <string name="smooth_downshift_toast">Internet too slow — quality lowered to %1$s</string>
 </resources>

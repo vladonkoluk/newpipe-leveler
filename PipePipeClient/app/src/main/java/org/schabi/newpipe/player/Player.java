@@ -139,6 +139,8 @@ public final class Player {
     @NonNull private final PlayerThumbnailController thumbnailController;
     @NonNull private final PlayerSurfaceController surfaceController;
     @NonNull private final PlayerSabrBackoffCountdown sabrBackoffCountdown;
+    // PipePipe Leveler: снижение качества при зависаниях
+    @NonNull private final PlayerStallDownshift stallDownshift;
     @NonNull private final PlayerBroadcastReceiver broadcastReceiverController;
     @NonNull private final PlayerListeners listeners;
     @NonNull private final PlayerPlaybackStateController playbackStateController;
@@ -269,7 +271,8 @@ public final class Player {
         trackSelector = createTrackSelector();
         dataSource = new PlayerDataSource(context, DownloaderImpl.USER_AGENT,
                 new DefaultBandwidthMeter.Builder(context).build());
-        loadController = new LoadController();
+        loadController = new LoadController(context);
+        stallDownshift = new PlayerStallDownshift(this);
 
         renderFactory = prefs.getBoolean(
                 context.getString(
@@ -419,6 +422,7 @@ public final class Player {
 
         liveIdle = false;
         stopSabrBackoffCountdown();
+        stallDownshift.release();
         surfaceController.cleanupVideoSurface();
 
         if (!exoPlayerIsNull()) {
@@ -810,6 +814,7 @@ public final class Player {
 
     void onPlaybackStateChanged(final int playbackState) {
         playbackStateController.onPlaybackStateChanged(playbackState);
+        stallDownshift.onPlaybackStateChanged(playbackState);
     }
 
     void onIsLoadingChanged(final boolean isLoading) {
@@ -985,6 +990,7 @@ public final class Player {
                 if (DEBUG) {
                     Log.d(TAG, "ExoPlayer - onSeekProcessed() called");
                 }
+                stallDownshift.onSeek();
                 if (isPrepared) {
                     saveStreamProgressState();
                 }
